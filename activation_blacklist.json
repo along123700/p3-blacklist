@@ -1,1 +1,14 @@
-{}
+{
+  "TEST-CODE-0000-0000": {
+    "revoked_date": "2024-12-01 10:00:00",
+    "reason": "测试用途",
+    "replaced_by": "NEW-CODE-0000-0000",
+    "added_from": "server"
+  },
+  "EXPIRED-CODE-1111-2222": {
+    "revoked_date": "2024-12-01 12:00:00", 
+    "reason": "过期",
+    "replaced_by": "",
+    "added_from": "server"
+  }
+}
